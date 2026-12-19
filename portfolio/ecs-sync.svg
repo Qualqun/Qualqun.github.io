@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <title>SyncPlayer → LocalTransform</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#24374a"/>
+    </pattern>
+    <g id="client" stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+      <rect width="56" height="35" rx="5"/>
+      <path d="M28 35v10m-15 0h30"/>
+    </g>
+    <g id="server" stroke="#ffa360" stroke-width="4">
+      <rect width="56" height="20" rx="5"/>
+      <rect y="27" width="56" height="20" rx="5"/>
+      <path d="M9 10h6m4 0h6M9 37h6m4 0h6"/>
+    </g>
+    <style>
+      text{font:28px Consolas,monospace;fill:#9db1c7}
+      .label{font:600 32px Segoe UI,sans-serif;fill:#edf5ff}
+      .active{fill:#63e7f8}
+      .value{font-weight:bold;fill:#e2fbff}
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="#0a1320"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <g fill="#111f2f" stroke="#30455b" stroke-width="2">
+    <rect x="283" y="46" width="634" height="198" rx="20"/>
+    <rect x="42" y="362" width="531" height="268" rx="20"/>
+    <rect x="627" y="362" width="531" height="268" rx="20"/>
+  </g>
+  <use href="#server" x="507" y="82"/>
+  <text class="label" x="586" y="117">Server</text>
+  <g text-anchor="middle">
+    <text class="active" x="425" y="195">SyncPlayer</text>
+    <text class="active" x="748" y="195">LocalTransform</text>
+  </g>
+  <path stroke="#ffa360" stroke-width="4" d="M536 186h80m-14-14 14 14-14 14"/>
+  <path stroke="#53e6fc" stroke-width="5" stroke-linejoin="round" d="M218 347v-43q0-12 12-12h182q12 0 12-12v-22m-14 14 14-14 14 14M748 258v22q0 12 12 12h211q12 0 12 12v43m-14-14 14 14 14-14"/>
+  <g color="#53e6fc">
+    <use href="#client" x="84" y="398"/>
+    <use href="#client" x="669" y="398"/>
+  </g>
+  <text class="label" x="164" y="431">Client A</text>
+  <text class="label" x="749" y="431">Client B</text>
+  <path stroke="#324559" stroke-width="2" d="M80 470h455m130 0h455"/>
+  <text x="81" y="525">LocalTransform</text>
+  <text x="81" y="587" class="active">SyncPlayer</text>
+  <text x="665" y="525" class="active">LocalTransform</text>
+  <text x="665" y="587">SyncPlayer</text>
+  <g text-anchor="end">
+    <text x="534" y="525">(0, 0, 0)</text>
+    <text x="534" y="587" class="value">(5, 5, 15)</text>
+    <text x="1120" y="525" class="value">(5, 5, 15)</text>
+    <text x="1120" y="587">(0, 0, 0)</text>
+  </g>
+</svg>

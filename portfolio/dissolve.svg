@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <title>ExtractionZ · Shader Graph</title>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#263346"/>
+    </pattern>
+    <style>
+      text{font:500 26px 'Segoe UI',sans-serif;fill:#eff5ff}
+      .group{fill:#101c2bec;stroke:#2c4a60;stroke-width:2}
+      .node{fill:#1f3347;stroke:#44647e;stroke-width:2}
+      .fx .node{fill:#392a26;stroke:#855237}
+      .head{font:600 23px Consolas,monospace;letter-spacing:2px;fill:#63e7fc}
+      .fx .head{fill:#ffb375}
+      .wire{fill:none;stroke:#5edff5;stroke-width:4}
+      .fx .wire{stroke:#ffa360}
+      .param{font:23px Consolas,monospace;fill:#ffbe87}
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="#09121f"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect class="group" x="30" y="34" width="745" height="280" rx="20"/>
+  <rect x="30" y="343" width="745" height="300" rx="20" fill="#201b1def" stroke="#573e32" stroke-width="2"/>
+  <rect class="group" x="842" y="78" width="328" height="499" rx="18"/>
+  <path fill="#28394c" d="M842 96q0-18 18-18h292q18 0 18 18v48H842z"/>
+  <text x="875" y="121" style="font-weight:700;font-size:30px">Fragment</text>
+  <g>
+    <text class="head" x="59" y="81">01   MATERIAL</text>
+    <path class="wire" d="M285 137H700C790 137 784 184 842 184M285 201H364C400 201 397 165 447 165H671C769 165 780 241 842 241M285 265H365C411 265 409 235 459 235H670C777 235 767 298 842 298M365 265H505M690 265C757 265 771 355 842 355"/>
+    <rect class="node" x="58" y="111" width="228" height="52" rx="10"/>
+    <rect class="node" x="58" y="175" width="228" height="52" rx="10"/>
+    <rect class="node" x="58" y="239" width="228" height="52" rx="10"/>
+    <rect class="node" x="505" y="242" width="185" height="46" rx="10"/>
+    <text x="82" y="146">Main Texture</text>
+    <text x="82" y="210">Normal Map</text>
+    <text x="82" y="274">Metal Map</text>
+    <text x="538" y="274">Multiply</text>
+    <text x="390" y="226" style="font:21px Consolas;fill:#68e4ff">R</text>
+    <text x="391" y="288" style="font:21px Consolas;fill:#68e4ff">A</text>
+    <path class="wire" d="M595 242v-41"/>
+    <rect x="506" y="179" width="181" height="43" rx="9" fill="#101c2b"/>
+    <text x="526" y="207" style="font:23px Consolas;fill:#68e4ff">Smoothness</text>
+    <g fill="#63e7fc">
+      <circle cx="842" cy="184" r="8"/><circle cx="842" cy="241" r="8"/>
+      <circle cx="842" cy="298" r="8"/><circle cx="842" cy="355" r="8"/>
+    </g>
+    <text x="875" y="193">Base Color</text>
+    <text x="875" y="250">Normal</text>
+    <text x="875" y="307">Metallic</text>
+    <text x="875" y="364">Smoothness</text>
+  </g>
+  <g class="fx">
+    <text class="head" x="59" y="389">02   DISSOLVE</text>
+    <path class="wire" d="M158 472V535M156 585V560M225 541H260C284 541 280 444 316 444M260 541C277 541 263 628 309 628H728C808 628 782 517 842 517M394 470V493M722 461C782 461 777 430 842 430M642 428v14"/>
+    <rect class="node" x="58" y="421" width="199" height="53" rx="10"/>
+    <rect class="node" x="89" y="515" width="136" height="52" rx="10"/>
+    <rect class="node" x="307" y="418" width="182" height="52" rx="10"/>
+    <rect class="node" x="302" y="480" width="215" height="51" rx="10"/>
+    <rect class="node" x="568" y="436" width="157" height="52" rx="10"/>
+    <path class="wire" d="M517 505C545 505 537 461 568 461M396 531V581"/>
+    <text x="82" y="456">Simple Noise</text>
+    <text x="133" y="550">Add</text>
+    <text x="334" y="453">Subtract</text>
+    <text x="327" y="514">Comparison</text>
+    <text x="604" y="470">Branch</text>
+    <text class="param" x="118" y="606">Amount</text>
+    <text class="param" x="311" y="606">Outline Length</text>
+    <text class="param" x="559" y="418">Outline Color</text>
+    <circle cx="842" cy="430" r="8" fill="#ffa360"/>
+    <circle cx="842" cy="517" r="8" fill="#ffa360"/>
+    <text x="875" y="439">Emission</text>
+    <text x="875" y="526">Alpha Clip Threshold</text>
+  </g>
+</svg>
